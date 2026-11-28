@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>পাসওয়ার্ড তৈরি — Password Generator | SP Tools</title>
+<meta name="description" content="শক্তিশালী এলোমেলো পাসওয়ার্ড বানান — শক্তির মাপকাঠিসহ। SP Tools — ফ্রি অনলাইন টুল, আপনার ডেটা কোথাও পাঠানো হয় না।">
+<meta name="keywords" content="পাসওয়ার্ড তৈরি, Password Generator, SP Tools, SP Siam Ahmed project, sp siam ahmed, md siam, md siam project, nlith agency">
+<meta name="author" content="SP Siam Ahmed">
+<link rel="canonical" href="https://sp-tools-bd.netlify.app/tools/password-generator/">
+<meta property="og:title" content="পাসওয়ার্ড তৈরি — Password Generator | SP Tools">
+<meta property="og:description" content="শক্তিশালী এলোমেলো পাসওয়ার্ড বানান — শক্তির মাপকাঠিসহ। SP Tools — ফ্রি অনলাইন টুল, আপনার ডেটা কোথাও পাঠানো হয় না।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sp-tools-bd.netlify.app/tools/password-generator/">
+<meta property="og:site_name" content="SP Tools">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="পাসওয়ার্ড তৈরি — Password Generator | SP Tools">
+<meta name="twitter:description" content="শক্তিশালী এলোমেলো পাসওয়ার্ড বানান — শক্তির মাপকাঠিসহ। SP Tools — ফ্রি অনলাইন টুল, আপনার ডেটা কোথাও পাঠানো হয় না।">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "পাসওয়ার্ড তৈরি — Password Generator | SP Tools", "description": "শক্তিশালী এলোমেলো পাসওয়ার্ড বানান — শক্তির মাপকাঠিসহ। SP Tools — ফ্রি অনলাইন টুল, আপনার ডেটা কোথাও পাঠানো হয় না।", "url": "https://sp-tools-bd.netlify.app/tools/password-generator/", "inLanguage": "bn", "author": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency"}}, "publisher": {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}}</script>
+</head>
+<body data-tool="password-generator">
+<a class="skip" href="#main">মূল লেখায় যান</a>
+<header class="site"><div class="bar">
+<a class="logo" href="/"><span class="logo-mark">SP</span> SP Tools</a>
+<nav class="main" aria-label="প্রধান মেনু">
+<a href="/">হোম</a><a href="/tools/">সব টুল</a><a href="/categories/">ক্যাটাগরি</a><a href="/popular/">জনপ্রিয় টুল</a><a href="/guides/">গাইড</a><a href="/about/">আমাদের সম্পর্কে</a>
+</nav>
+<button class="toggle-dark" id="theme-toggle" type="button">🌙 ডার্ক মোড</button>
+</div></header>
+<main id="main">
+<div class="container">
+<p class="breadcrumb"><a href="/">হোম</a> / <a href="/tools/">সব টুল</a> / পাসওয়ার্ড তৈরি</p>
+<h1>পাসওয়ার্ড তৈরি — Password Generator</h1>
+<p>শক্তিশালী এলোমেলো পাসওয়ার্ড বানান — শক্তির মাপকাঠিসহ। পাসওয়ার্ড আপনার ব্রাউজারেই তৈরি হয়, কোথাও সংরক্ষণ হয় না।</p>
+<div class="privacy-note"><b>🔒 গোপনীয়তার কথা:</b> আপনার ডেটা কোথাও পাঠানো হয় না — সব কাজ আপনার ব্রাউজারেই হয়। কোনো অ্যাকাউন্ট লাগে না, কিছু আপলোড হয় না।</div>
+<div class="tool-box">
+<label for="pw-len">দৈর্ঘ্য (অক্ষর সংখ্যা)</label>
+<input type="number" id="pw-len" value="12" min="4" max="64">
+<p>
+<label><input type="checkbox" id="pw-lower" checked> ছোট হাতের অক্ষর (a-z)</label><br>
+<label><input type="checkbox" id="pw-upper" checked> বড় হাতের অক্ষর (A-Z)</label><br>
+<label><input type="checkbox" id="pw-digit" checked> সংখ্যা (0-9)</label><br>
+<label><input type="checkbox" id="pw-symbol" checked> চিহ্ন (!@#$...)</label>
+</p>
+<p><button class="btn" type="button" id="pw-btn">নতুন পাসওয়ার্ড বানান</button></p>
+<label for="pw-output">পাসওয়ার্ড</label>
+<input type="text" id="pw-output" readonly>
+<p><button class="btn small ghost" type="button" data-copy-target="pw-output">পাসওয়ার্ড কপি করুন</button></p>
+<div id="pw-meter"></div>
+</div>
+<div class="notice"><b>নিরাপদ পাসওয়ার্ডের নিয়ম:</b> কমপক্ষে ১২ অক্ষর, বড়-ছোট অক্ষর, সংখ্যা ও চিহ্ন মিশিয়ে নিন। একই পাসওয়ার্ড দুই জায়গায় ব্যবহার করবেন না।</div>
+
+<h2>আরও টুল</h2>
+<div class="grid"><article class="card" data-tool-card data-cat="generator" data-search="এলোমেলো সংখ্যা Random Number Generator যেকোনো সীমার মধ্যে এলোমেলো সংখ্যা তৈরি করুন। জেনারেটর"><div class="tool-icon">🎲</div><h3><a href="/tools/random-number/">এলোমেলো সংখ্যা</a></h3><p>যেকোনো সীমার মধ্যে এলোমেলো সংখ্যা তৈরি করুন।</p><span class="tag">জেনারেটর</span><p><a class="btn small" href="/tools/random-number/">ব্যবহার করুন →</a></p></article><article class="card" data-tool-card data-cat="generator" data-search="রঙের প্যালেট Color Palette Generator একটি রং থেকে মিলিয়ে পাঁচ রঙের প্যালেট বানান। জেনারেটর"><div class="tool-icon">🎨</div><h3><a href="/tools/color-palette/">রঙের প্যালেট</a></h3><p>একটি রং থেকে মিলিয়ে পাঁচ রঙের প্যালেট বানান।</p><span class="tag">জেনারেটর</span><p><a class="btn small" href="/tools/color-palette/">ব্যবহার করুন →</a></p></article><article class="card" data-tool-card data-cat="generator" data-search="স্লাগ তৈরি Slug Generator শিরোনাম থেকে URL-বান্ধব স্লাগ তৈরি করুন। জেনারেটর"><div class="tool-icon">🔗</div><h3><a href="/tools/slug-generator/">স্লাগ তৈরি</a></h3><p>শিরোনাম থেকে URL-বান্ধব স্লাগ তৈরি করুন।</p><span class="tag">জেনারেটর</span><p><a class="btn small" href="/tools/slug-generator/">ব্যবহার করুন →</a></p></article></div>
+<p><a class="btn ghost" href="/tools/">সব টুল দেখুন →</a></p>
+</div>
+</main>
+<footer class="site"><div class="container">
+<div class="foot-grid">
+<div><h3>SP Tools</h3><p>বাংলাদেশের জন্য অনলাইন টুলের সংগ্রহ — লেখা, হিসাব, রূপান্তর, জেনারেটর ও ডেভেলপার টুল। সব কাজ আপনার ব্রাউজারেই হয়, কিছু আপলোড হয় না।</p></div>
+<div><h3>দ্রুত লিংক</h3><p><a href="/tools/">সব টুল</a><br><a href="/categories/">ক্যাটাগরি</a><br><a href="/popular/">জনপ্রিয় টুল</a><br><a href="/guides/">গাইড</a><br><a href="/faq/">জিজ্ঞাসা</a></p></div>
+<div><h3>তথ্য</h3><p><a href="/about/">আমাদের সম্পর্কে</a><br><a href="/privacy/">গোপনীয়তা নীতি</a><br><a href="/terms/">শর্তাবলী</a><br><a href="/contact/">যোগাযোগ</a><br><a href="/developer/">ডেভেলপার</a></p></div>
+</div>
+<div class="foot-bottom">
+<p>Project by <a href="https://nlith-agency.netlify.app/">Nlith Agency</a> &nbsp;|&nbsp; Developer: <a href="/developer/">SP Siam Ahmed</a>, CEO Nlith Agency</p>
+<p class="small">© ২০২৬ SP Tools — সব টুল আপনার ব্রাউজারে চলে; কোনো তথ্য সার্ভারে পাঠানো হয় না।</p>
+</div>
+</div></footer>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
